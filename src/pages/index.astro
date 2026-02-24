@@ -1,0 +1,191 @@
+---
+import '../styles/global.css';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Skills from '../components/Skills.astro';
+import Experience from '../components/Experience.astro';
+import Projects from '../components/Projects.astro';
+import Contact from '../components/Contact.astro';
+---
+
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tanvir Mahatab Nadim | Electrical Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      html { scroll-behavior: smooth; }
+      body { font-family: 'Inter', sans-serif; }
+
+      #theme-toggle {
+        width: 52px;
+        height: 28px;
+        background-color: #4f46e5;
+        border-radius: 9999px;
+        position: relative;
+        cursor: pointer;
+        border: none;
+        transition: background-color 0.3s ease;
+        flex-shrink: 0;
+      }
+      #theme-toggle::after {
+        content: '';
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 22px;
+        height: 22px;
+        background: white;
+        border-radius: 50%;
+        transition: transform 0.3s ease;
+      }
+
+      /* Light mode */
+      html.light body {
+        background-color: #f1f5f9;
+        color: #0f172a;
+      }
+      html.light #theme-toggle {
+        background-color: #e5e7eb;
+      }
+      html.light #theme-toggle::after {
+        transform: translateX(24px);
+        background: #4f46e5;
+      }
+      html.light .nav-bar {
+        background-color: rgba(241,245,249,0.85);
+        border-color: #e2e8f0;
+      }
+      html.light .nav-link {
+        color: #475569;
+      }
+      html.light .nav-link:hover {
+        color: #6366f1;
+      }
+      html.light .card-primary {
+        background-color: #ffffff;
+        border-color: #e2e8f0;
+      }
+      html.light .card-secondary {
+        background-color: #f1f5f9;
+        border-color: #cbd5e1;
+      }
+      html.light .card-secondary:hover {
+        border-color: #6366f1;
+      }
+      html.light .t-primary {
+        color: #0f172a;
+      }
+      html.light .t-secondary {
+        color: #334155;
+      }
+      html.light .t-muted {
+        color: #475569;
+      }
+      html.light .t-faint {
+        color: #64748b;
+      }
+      html.light .tag {
+        background-color: #e2e8f0;
+        color: #475569;
+        border-color: #cbd5e1;
+      }
+      html.light .skill-track {
+        background-color: #e2e8f0;
+      }
+      html.light .icon-box {
+        background-color: rgba(99,102,241,0.12);
+      }
+      html.light .badge {
+        background-color: rgba(99,102,241,0.1);
+      }
+      html.light .contact-card {
+        background-color: #f1f5f9;
+        border-color: #e2e8f0;
+      }
+      html.light .contact-card:hover {
+        border-color: #6366f1;
+      }
+      html.light .input-field {
+        background-color: #f1f5f9;
+        border-color: #cbd5e1;
+        color: #0f172a;
+      }
+      html.light .input-field:focus {
+        border-color: #6366f1;
+      }
+      html.light .input-field::placeholder {
+        color: #94a3b8;
+      }
+      html.light .footer-text {
+        color: #94a3b8;
+        border-color: #e2e8f0;
+      }
+      html.light .stat-box {
+        background-color: #f1f5f9;
+        border-color: #cbd5e1;
+      }
+      html.light .green-badge {
+        background-color: rgba(34,197,94,0.1);
+        border-color: rgba(34,197,94,0.2);
+        color: #16a34a;
+      }
+      html.light .chip {
+        background-color: #e2e8f0;
+        color: #475569;
+      }
+    </style>
+    <script is:inline>
+      const saved = localStorage.getItem('theme') || 'dark';
+      document.documentElement.className = saved;
+    </script>
+  </head>
+
+  <body class="bg-gray-950 text-white transition-colors duration-300">
+
+    <nav class="nav-bar fixed top-0 w-full z-50 bg-gray-950/80 backdrop-blur-md border-b border-gray-800 transition-colors duration-300">
+      <div class="max-w-3xl mx-auto px-6 py-4 flex justify-between items-center">
+        <span class="text-xl font-bold text-indigo-400">TMN.</span>
+        <div class="flex items-center gap-6">
+          <div class="hidden md:flex gap-6 text-sm">
+            <a href="#about" class="nav-link text-gray-400 hover:text-indigo-400 transition">About</a>
+            <a href="#skills" class="nav-link text-gray-400 hover:text-indigo-400 transition">Skills</a>
+            <a href="#experience" class="nav-link text-gray-400 hover:text-indigo-400 transition">Experience</a>
+            <a href="#projects" class="nav-link text-gray-400 hover:text-indigo-400 transition">Projects</a>
+            <a href="#contact" class="nav-link text-gray-400 hover:text-indigo-400 transition">Contact</a>
+          </div>
+          <div class="flex items-center gap-2 text-sm">
+            <span>🌙</span>
+            <button id="theme-toggle" aria-label="Toggle theme"></button>
+            <span>☀️</span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-6 pt-28 pb-20 space-y-6">
+      <Hero />
+      <About />
+      <Skills />
+      <Experience />
+      <Projects />
+      <Contact />
+    </main>
+
+    <footer class="footer-text text-center text-gray-600 text-sm py-8 border-t border-gray-800 transition-colors duration-300">
+      2025 Tanvir Mahatab Nadim. All rights reserved.
+    </footer>
+
+    <script is:inline>
+      const toggle = document.getElementById('theme-toggle');
+      toggle.addEventListener('click', () => {
+        const html = document.documentElement;
+        const isNowLight = html.classList.contains('dark');
+        html.className = isNowLight ? 'light' : 'dark';
+        localStorage.setItem('theme', isNowLight ? 'light' : 'dark');
+      });
+    </script>
+
+  </body>
+</html>

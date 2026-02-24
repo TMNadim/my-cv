@@ -1,0 +1,219 @@
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; }
+
+/* ===== LIGHT MODE OVERRIDES ===== */
+
+html.light body {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+html.light .card-primary {
+  background-color: #f4f4f5;
+  border-color: #e4e4e7;
+}
+
+html.light .card-secondary {
+  background-color: #ffffff;
+  border-color: #e4e4e7;
+}
+
+html.light .card-secondary:hover {
+  border-color: #6366f1;
+}
+
+html.light .nav-bar {
+  background-color: rgba(255,255,255,0.85);
+  border-color: #e4e4e7;
+}
+
+html.light .nav-link {
+  color: #52525b;
+}
+
+html.light .t-primary {
+  color: #09090b;
+}
+
+html.light .t-secondary {
+  color: #27272a;
+}
+
+html.light .t-muted {
+  color: #52525b;
+}
+
+html.light .t-faint {
+  color: #71717a;
+}
+
+html.light .tag {
+  background-color: #f4f4f5;
+  color: #52525b;
+  border-color: #d4d4d8;
+}
+
+html.light .skill-track {
+  background-color: #e4e4e7;
+}
+
+html.light .icon-box {
+  background-color: rgba(99,102,241,0.1);
+}
+
+html.light .badge {
+  background-color: rgba(99,102,241,0.1);
+}
+
+html.light .stat-box {
+  background-color: #ffffff;
+  border-color: #e4e4e7;
+}
+
+html.light .chip {
+  background-color: #e4e4e7;
+  color: #3f3f46;
+}
+
+html.light .green-badge {
+  background-color: rgba(34,197,94,0.08);
+  border-color: rgba(34,197,94,0.2);
+  color: #16a34a;
+}
+
+html.light .contact-card {
+  background-color: #ffffff;
+  border-color: #e4e4e7;
+}
+
+html.light .contact-card:hover {
+  border-color: #6366f1;
+}
+
+html.light .input-field {
+  background-color: #f4f4f5;
+  border-color: #d4d4d8;
+  color: #09090b;
+}
+
+html.light .input-field::placeholder {
+  color: #a1a1aa;
+}
+
+html.light .footer-text {
+  color: #a1a1aa;
+  border-color: #e4e4e7;
+}
+
+html.light .hero-btn {
+  background-color: #e4e4e7;
+  color: #27272a;
+}
+
+html.light .hero-btn:hover {
+  background-color: #d4d4d8;
+}
+
+html.light .photo-ring {
+  background-color: #f4f4f5;
+}
+
+
+/* =====================
+   THEME OPTION 1: WARM WHITE (Notion style)
+   To use: uncomment this block, comment out current light mode styles
+   ===================== */
+/*
+html.light body { background-color: #fafaf9; color: #1c1917; }
+html.light .card-primary { background-color: #f5f0eb; border-color: #e7e0d8; }
+html.light .card-secondary { background-color: #fafaf9; border-color: #e7e0d8; }
+html.light .card-secondary:hover { border-color: #6366f1; }
+html.light .nav-bar { background-color: rgba(250,250,249,0.85); border-color: #e7e0d8; }
+html.light .nav-link { color: #57534e; }
+html.light .t-primary { color: #1c1917; }
+html.light .t-secondary { color: #292524; }
+html.light .t-muted { color: #57534e; }
+html.light .t-faint { color: #78716c; }
+html.light .tag { background-color: #f5f0eb; color: #57534e; border-color: #ddd6cc; }
+html.light .skill-track { background-color: #e7e0d8; }
+html.light .icon-box { background-color: rgba(99,102,241,0.1); }
+html.light .badge { background-color: rgba(99,102,241,0.1); }
+html.light .stat-box { background-color: #fafaf9; border-color: #e7e0d8; }
+html.light .chip { background-color: #f5f0eb; color: #57534e; }
+html.light .green-badge { background-color: rgba(34,197,94,0.08); border-color: rgba(34,197,94,0.2); color: #15803d; }
+html.light .contact-card { background-color: #fafaf9; border-color: #e7e0d8; }
+html.light .contact-card:hover { border-color: #6366f1; }
+html.light .input-field { background-color: #f5f0eb; border-color: #ddd6cc; color: #1c1917; }
+html.light .input-field::placeholder { color: #a8a29e; }
+html.light .footer-text { color: #a8a29e; border-color: #e7e0d8; }
+html.light .hero-btn { background-color: #f5f0eb; color: #292524; }
+html.light .hero-btn:hover { background-color: #e7e0d8; }
+html.light .photo-ring { background-color: #f5f0eb; }
+/*
+
+
+/* =====================
+   THEME OPTION 2: COOL SLATE (Linear / Vercel style)
+   To use: uncomment this block, comment out current light mode styles
+   ===================== */
+/*
+html.light body { background-color: #f0f4f8; color: #0f172a; }
+html.light .card-primary { background-color: #e8eef4; border-color: #d0d9e3; }
+html.light .card-secondary { background-color: #f0f4f8; border-color: #d0d9e3; }
+html.light .card-secondary:hover { border-color: #6366f1; }
+html.light .nav-bar { background-color: rgba(240,244,248,0.85); border-color: #d0d9e3; }
+html.light .nav-link { color: #475569; }
+html.light .t-primary { color: #0f172a; }
+html.light .t-secondary { color: #1e293b; }
+html.light .t-muted { color: #475569; }
+html.light .t-faint { color: #64748b; }
+html.light .tag { background-color: #dce4ed; color: #475569; border-color: #c2cdd9; }
+html.light .skill-track { background-color: #d0d9e3; }
+html.light .icon-box { background-color: rgba(99,102,241,0.1); }
+html.light .badge { background-color: rgba(99,102,241,0.1); }
+html.light .stat-box { background-color: #f0f4f8; border-color: #d0d9e3; }
+html.light .chip { background-color: #dce4ed; color: #475569; }
+html.light .green-badge { background-color: rgba(34,197,94,0.08); border-color: rgba(34,197,94,0.2); color: #15803d; }
+html.light .contact-card { background-color: #f0f4f8; border-color: #d0d9e3; }
+html.light .contact-card:hover { border-color: #6366f1; }
+html.light .input-field { background-color: #e8eef4; border-color: #c2cdd9; color: #0f172a; }
+html.light .input-field::placeholder { color: #94a3b8; }
+html.light .footer-text { color: #94a3b8; border-color: #d0d9e3; }
+html.light .hero-btn { background-color: #dce4ed; color: #1e293b; }
+html.light .hero-btn:hover { background-color: #c2cdd9; }
+html.light .photo-ring { background-color: #dce4ed; }
+/*
+
+
+/* =====================
+   THEME OPTION 3: SOFT BLUE-GRAY (improved current)
+   To use: uncomment this block, comment out current light mode styles
+   ===================== */
+/*
+html.light body { background-color: #eef2f7; color: #0f172a; }
+html.light .card-primary { background-color: #e2e8f0; border-color: #cbd5e1; }
+html.light .card-secondary { background-color: #eef2f7; border-color: #cbd5e1; }
+html.light .card-secondary:hover { border-color: #6366f1; }
+html.light .nav-bar { background-color: rgba(238,242,247,0.85); border-color: #cbd5e1; }
+html.light .nav-link { color: #475569; }
+html.light .t-primary { color: #0f172a; }
+html.light .t-secondary { color: #1e293b; }
+html.light .t-muted { color: #475569; }
+html.light .t-faint { color: #64748b; }
+html.light .tag { background-color: #d1dae6; color: #475569; border-color: #b8c5d4; }
+html.light .skill-track { background-color: #cbd5e1; }
+html.light .icon-box { background-color: rgba(99,102,241,0.1); }
+html.light .badge { background-color: rgba(99,102,241,0.1); }
+html.light .stat-box { background-color: #eef2f7; border-color: #cbd5e1; }
+html.light .chip { background-color: #d1dae6; color: #475569; }
+html.light .green-badge { background-color: rgba(34,197,94,0.08); border-color: rgba(34,197,94,0.2); color: #15803d; }
+html.light .contact-card { background-color: #eef2f7; border-color: #cbd5e1; }
+html.light .contact-card:hover { border-color: #6366f1; }
+html.light .input-field { background-color: #e2e8f0; border-color: #b8c5d4; color: #0f172a; }
+html.light .input-field::placeholder { color: #94a3b8; }
+html.light .footer-text { color: #94a3b8; border-color: #cbd5e1; }
+html.light .hero-btn { background-color: #d1dae6; color: #1e293b; }
+html.light .hero-btn:hover { background-color: #b8c5d4; }
+html.light .photo-ring { background-color: #d1dae6; }
+/*
